@@ -1,0 +1,21 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Num: ");
+        int num = sc.nextInt();
+        int count = 0;
+        for(int start = 1;start <= num;start++){
+            int sum = 0;
+            for(int j=start; sum < num;j++){
+                sum += j;
+                if(sum == num){
+                    count++;
+                    break;
+                }
+            }
+        }
+        System.out.println("Total Ways: "+ count); 
+        sc.close();
+    }
+}
