@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-02T19:22:14.838Z",
+  "updatedAt": "2026-12-02T19:22:52.774Z",
   "problems": [
+    {
+      "frontendId": "668",
+      "title": "Kth Smallest Number in Multiplication Table",
+      "slug": "kth-smallest-number-in-multiplication-table",
+      "problemName": "0668-kth-smallest-number-in-multiplication-table",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-number-in-multiplication-table/",
+      "folderPath": "0668-kth-smallest-number-in-multiplication-table/",
+      "readmePath": "0668-kth-smallest-number-in-multiplication-table/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0668-kth-smallest-number-in-multiplication-table.java",
+          "path": "0668-kth-smallest-number-in-multiplication-table/0668-kth-smallest-number-in-multiplication-table.java",
+          "sha": "f921fc6a33c221f515cde1ed681ae1298e9e74b4",
+          "lastSyncedAt": "2026-12-02T19:22:52.774Z"
+        }
+      ]
+    },
     {
       "frontendId": "1012",
       "title": "Numbers With Repeated Digits",
