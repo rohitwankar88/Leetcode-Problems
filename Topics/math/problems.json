@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-02T19:23:34.295Z",
+  "updatedAt": "2026-12-02T19:23:51.698Z",
   "problems": [
     {
       "frontendId": "233",
@@ -64,6 +64,26 @@
           "path": "0793-preimage-size-of-factorial-zeroes-function/0793-preimage-size-of-factorial-zeroes-function.java",
           "sha": "78a27079ad0b2b2920f8a8ca538cc2602f1145e3",
           "lastSyncedAt": "2026-12-02T19:23:04.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "829",
+      "title": "Consecutive Numbers Sum",
+      "slug": "consecutive-numbers-sum",
+      "problemName": "0829-consecutive-numbers-sum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/consecutive-numbers-sum/",
+      "folderPath": "0829-consecutive-numbers-sum/",
+      "readmePath": "0829-consecutive-numbers-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0829-consecutive-numbers-sum.java",
+          "path": "0829-consecutive-numbers-sum/0829-consecutive-numbers-sum.java",
+          "sha": "5b2185e20a84d9c5e29e243516a617a66881f2c4",
+          "lastSyncedAt": "2026-12-02T19:23:51.698Z"
         }
       ]
     },
