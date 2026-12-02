@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-02T19:22:52.774Z",
+  "updatedAt": "2026-12-02T19:23:04.749Z",
   "problems": [
     {
       "frontendId": "668",
@@ -24,6 +24,26 @@
           "path": "0668-kth-smallest-number-in-multiplication-table/0668-kth-smallest-number-in-multiplication-table.java",
           "sha": "f921fc6a33c221f515cde1ed681ae1298e9e74b4",
           "lastSyncedAt": "2026-12-02T19:22:52.774Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "793",
+      "title": "Preimage Size of Factorial Zeroes Function",
+      "slug": "preimage-size-of-factorial-zeroes-function",
+      "problemName": "0793-preimage-size-of-factorial-zeroes-function",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/preimage-size-of-factorial-zeroes-function/",
+      "folderPath": "0793-preimage-size-of-factorial-zeroes-function/",
+      "readmePath": "0793-preimage-size-of-factorial-zeroes-function/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0793-preimage-size-of-factorial-zeroes-function.java",
+          "path": "0793-preimage-size-of-factorial-zeroes-function/0793-preimage-size-of-factorial-zeroes-function.java",
+          "sha": "78a27079ad0b2b2920f8a8ca538cc2602f1145e3",
+          "lastSyncedAt": "2026-12-02T19:23:04.749Z"
         }
       ]
     },
