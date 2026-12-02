@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-02T19:23:04.749Z",
+  "updatedAt": "2026-12-02T19:23:34.295Z",
   "problems": [
     {
       "frontendId": "668",
@@ -44,6 +44,26 @@
           "path": "0793-preimage-size-of-factorial-zeroes-function/0793-preimage-size-of-factorial-zeroes-function.java",
           "sha": "78a27079ad0b2b2920f8a8ca538cc2602f1145e3",
           "lastSyncedAt": "2026-12-02T19:23:04.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "878",
+      "title": "Nth Magical Number",
+      "slug": "nth-magical-number",
+      "problemName": "0878-nth-magical-number",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/nth-magical-number/",
+      "folderPath": "0878-nth-magical-number/",
+      "readmePath": "0878-nth-magical-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0878-nth-magical-number.java",
+          "path": "0878-nth-magical-number/0878-nth-magical-number.java",
+          "sha": "1164ccfb4d7bf8289c133b89f1c8eb898d416964",
+          "lastSyncedAt": "2026-12-02T19:23:34.295Z"
         }
       ]
     }
