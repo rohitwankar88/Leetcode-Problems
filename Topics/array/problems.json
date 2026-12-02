@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T19:22:14.838Z",
+  "updatedAt": "2026-12-02T19:24:26.256Z",
   "problems": [
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "1929-concatenation-of-array/",
+      "readmePath": "1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1929-concatenation-of-array.cpp",
+          "path": "1929-concatenation-of-array/1929-concatenation-of-array.cpp",
+          "sha": "65a310862eb44e532a0a97d9bc54c64efeb6e4cc",
+          "lastSyncedAt": "2026-12-02T19:24:26.256Z"
+        }
+      ]
+    },
     {
       "frontendId": "2183",
       "title": "Count Array Pairs Divisible by K",
