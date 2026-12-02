@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-02T19:23:34.295Z",
+  "updatedAt": "2026-12-02T19:24:36.600Z",
   "problems": [
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "0268-missing-number/",
+      "readmePath": "0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0268-missing-number.cpp",
+          "path": "0268-missing-number/0268-missing-number.cpp",
+          "sha": "7bbc3a4c5eabe549ed7a5826f810c0976b50f926",
+          "lastSyncedAt": "2026-12-02T19:24:36.600Z"
+        }
+      ]
+    },
     {
       "frontendId": "668",
       "title": "Kth Smallest Number in Multiplication Table",
