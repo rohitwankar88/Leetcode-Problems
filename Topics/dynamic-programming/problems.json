@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-02T19:22:02.209Z",
+  "updatedAt": "2026-12-02T19:23:14.261Z",
   "problems": [
+    {
+      "frontendId": "600",
+      "title": "Non-negative Integers without Consecutive Ones",
+      "slug": "non-negative-integers-without-consecutive-ones",
+      "problemName": "0600-non-negative-integers-without-consecutive-ones",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/non-negative-integers-without-consecutive-ones/",
+      "folderPath": "0600-non-negative-integers-without-consecutive-ones/",
+      "readmePath": "0600-non-negative-integers-without-consecutive-ones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0600-non-negative-integers-without-consecutive-ones.java",
+          "path": "0600-non-negative-integers-without-consecutive-ones/0600-non-negative-integers-without-consecutive-ones.java",
+          "sha": "f4b80acef9a8f93dc0f7b1eff3ede1e9532f79e7",
+          "lastSyncedAt": "2026-12-02T19:23:14.261Z"
+        }
+      ]
+    },
     {
       "frontendId": "1012",
       "title": "Numbers With Repeated Digits",
