@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-02T19:23:04.749Z",
+  "updatedAt": "2026-12-02T19:23:21.933Z",
   "problems": [
+    {
+      "frontendId": "233",
+      "title": "Number of Digit One",
+      "slug": "number-of-digit-one",
+      "problemName": "0233-number-of-digit-one",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-digit-one/",
+      "folderPath": "0233-number-of-digit-one/",
+      "readmePath": "0233-number-of-digit-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0233-number-of-digit-one.java",
+          "path": "0233-number-of-digit-one/0233-number-of-digit-one.java",
+          "sha": "ec38c8546075a579072a86455d547f9cd6d552ce",
+          "lastSyncedAt": "2026-12-02T19:23:21.933Z"
+        }
+      ]
+    },
     {
       "frontendId": "668",
       "title": "Kth Smallest Number in Multiplication Table",
