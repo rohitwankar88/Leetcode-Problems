@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T19:24:13.027Z",
+  "updatedAt": "2026-12-07T16:44:03.070Z",
   "problems": [
     {
       "frontendId": "151",
@@ -24,6 +24,26 @@
           "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.cpp",
           "sha": "f98ffd87ea4f5807031d01cac12e2e357704cd6a",
           "lastSyncedAt": "2026-12-02T19:24:13.027Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0344-reverse-string.java",
+          "path": "0344-reverse-string/0344-reverse-string.java",
+          "sha": "f5cdc11902412f1eb01b7034e1aa9d55826e20ad",
+          "lastSyncedAt": "2026-12-07T16:44:03.070Z"
         }
       ]
     }
