@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-10T18:30:18.027Z",
+  "updatedAt": "2026-12-10T18:47:03.157Z",
   "problems": [
     {
       "frontendId": "2183",
@@ -23,7 +23,7 @@
           "filename": "2183-count-array-pairs-divisible-by-k.java",
           "path": "2183-count-array-pairs-divisible-by-k/2183-count-array-pairs-divisible-by-k.java",
           "sha": "f299024271969cf80b0bad69bd58e19d4ea314e3",
-          "lastSyncedAt": "2026-12-10T18:30:18.027Z"
+          "lastSyncedAt": "2026-12-10T18:47:03.157Z"
         }
       ]
     }
