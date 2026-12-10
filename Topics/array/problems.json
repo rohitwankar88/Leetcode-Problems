@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T18:49:17.684Z",
+  "updatedAt": "2026-12-10T18:49:31.926Z",
   "problems": [
     {
       "frontendId": "1",
@@ -331,7 +331,7 @@
           "filename": "3065-minimum-operations-to-exceed-threshold-value-i.cpp",
           "path": "3065-minimum-operations-to-exceed-threshold-value-i/3065-minimum-operations-to-exceed-threshold-value-i.cpp",
           "sha": "c42e96065df8437844e11eb61e1a810acbb5628b",
-          "lastSyncedAt": "2026-12-10T18:33:22.099Z"
+          "lastSyncedAt": "2026-12-10T18:49:31.926Z"
         }
       ]
     }
