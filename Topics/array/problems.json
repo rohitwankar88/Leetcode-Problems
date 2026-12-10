@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T18:30:18.027Z",
+  "updatedAt": "2026-12-10T18:31:25.445Z",
   "problems": [
     {
       "frontendId": "1",
@@ -191,7 +191,7 @@
           "filename": "1929-concatenation-of-array.cpp",
           "path": "1929-concatenation-of-array/1929-concatenation-of-array.cpp",
           "sha": "65a310862eb44e532a0a97d9bc54c64efeb6e4cc",
-          "lastSyncedAt": "2026-12-02T19:24:26.256Z"
+          "lastSyncedAt": "2026-12-10T18:31:25.445Z"
         }
       ]
     },
