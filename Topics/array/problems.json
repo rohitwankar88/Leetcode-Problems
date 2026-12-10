@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T18:29:29.017Z",
+  "updatedAt": "2026-12-10T18:29:37.493Z",
   "problems": [
     {
       "frontendId": "1",
@@ -171,7 +171,7 @@
           "filename": "0283-move-zeroes.java",
           "path": "0283-move-zeroes/0283-move-zeroes.java",
           "sha": "d075ca2d3485d1cb5b9f34adb1fd713a6b056b0a",
-          "lastSyncedAt": "2026-12-10T18:29:08.400Z"
+          "lastSyncedAt": "2026-12-10T18:29:37.493Z"
         }
       ]
     },
