@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T18:47:03.157Z",
+  "updatedAt": "2026-12-10T18:47:24.555Z",
   "problems": [
     {
       "frontendId": "9",
@@ -123,7 +123,7 @@
           "filename": "0668-kth-smallest-number-in-multiplication-table.java",
           "path": "0668-kth-smallest-number-in-multiplication-table/0668-kth-smallest-number-in-multiplication-table.java",
           "sha": "f921fc6a33c221f515cde1ed681ae1298e9e74b4",
-          "lastSyncedAt": "2026-12-10T18:30:37.527Z"
+          "lastSyncedAt": "2026-12-10T18:47:24.555Z"
         }
       ]
     },
