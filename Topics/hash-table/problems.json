@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T18:29:49.210Z",
+  "updatedAt": "2026-12-10T18:30:00.154Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0217-contains-duplicate.java",
           "path": "0217-contains-duplicate/0217-contains-duplicate.java",
           "sha": "fe715bd605d9d0b44112b404ca55f0758d39b079",
-          "lastSyncedAt": "2026-12-07T00:46:30.789Z"
+          "lastSyncedAt": "2026-12-10T18:30:00.154Z"
         }
       ]
     },
