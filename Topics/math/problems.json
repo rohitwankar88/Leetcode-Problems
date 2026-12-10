@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T18:47:31.089Z",
+  "updatedAt": "2026-12-10T18:47:38.800Z",
   "problems": [
     {
       "frontendId": "9",
@@ -63,7 +63,7 @@
           "filename": "0233-number-of-digit-one.java",
           "path": "0233-number-of-digit-one/0233-number-of-digit-one.java",
           "sha": "ec38c8546075a579072a86455d547f9cd6d552ce",
-          "lastSyncedAt": "2026-12-10T18:30:52.114Z"
+          "lastSyncedAt": "2026-12-10T18:47:38.800Z"
         }
       ]
     },
