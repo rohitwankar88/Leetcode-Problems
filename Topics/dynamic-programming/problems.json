@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-10T18:46:58.154Z",
+  "updatedAt": "2026-12-10T18:47:36.159Z",
   "problems": [
     {
       "frontendId": "53",
@@ -111,7 +111,7 @@
           "filename": "0600-non-negative-integers-without-consecutive-ones.java",
           "path": "0600-non-negative-integers-without-consecutive-ones/0600-non-negative-integers-without-consecutive-ones.java",
           "sha": "f4b80acef9a8f93dc0f7b1eff3ede1e9532f79e7",
-          "lastSyncedAt": "2026-12-10T18:30:48.750Z"
+          "lastSyncedAt": "2026-12-10T18:47:36.159Z"
         }
       ]
     },
