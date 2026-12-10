@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T18:20:57.569Z",
+  "updatedAt": "2026-12-10T18:28:26.202Z",
   "problems": [
     {
       "frontendId": "1",
@@ -92,6 +92,26 @@
           "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
           "sha": "df75474057cc4f82b5f160601a8a5a17ca948b9d",
           "lastSyncedAt": "2026-12-03T18:11:39.799Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "0189-rotate-array/",
+      "readmePath": "0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0189-rotate-array.java",
+          "path": "0189-rotate-array/0189-rotate-array.java",
+          "sha": "4d3067058d76eff1994e0579e8fa941fe0b67235",
+          "lastSyncedAt": "2026-12-10T18:28:26.202Z"
         }
       ]
     },
