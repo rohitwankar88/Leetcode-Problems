@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T18:29:54.702Z",
+  "updatedAt": "2026-12-10T18:31:20.158Z",
   "problems": [
     {
       "frontendId": "151",
@@ -23,7 +23,7 @@
           "filename": "0151-reverse-words-in-a-string.cpp",
           "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.cpp",
           "sha": "f98ffd87ea4f5807031d01cac12e2e357704cd6a",
-          "lastSyncedAt": "2026-12-02T19:24:13.027Z"
+          "lastSyncedAt": "2026-12-10T18:31:20.158Z"
         }
       ]
     },
