@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-10T18:31:49.387Z",
+  "updatedAt": "2026-12-10T18:48:10.202Z",
   "problems": [
     {
       "frontendId": "1929",
@@ -23,7 +23,7 @@
           "filename": "1929-concatenation-of-array.cpp",
           "path": "1929-concatenation-of-array/1929-concatenation-of-array.cpp",
           "sha": "65a310862eb44e532a0a97d9bc54c64efeb6e4cc",
-          "lastSyncedAt": "2026-12-10T18:31:25.445Z"
+          "lastSyncedAt": "2026-12-10T18:48:10.202Z"
         }
       ]
     },
