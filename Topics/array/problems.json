@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T18:48:46.602Z",
+  "updatedAt": "2026-12-10T18:49:00.895Z",
   "problems": [
     {
       "frontendId": "1",
@@ -83,7 +83,7 @@
           "filename": "0075-sort-colors.cpp",
           "path": "0075-sort-colors/0075-sort-colors.cpp",
           "sha": "b02455eb20dfdd3b23c426bc85fa7843277afb17",
-          "lastSyncedAt": "2026-12-10T18:32:25.555Z"
+          "lastSyncedAt": "2026-12-10T18:49:00.895Z"
         }
       ]
     },
