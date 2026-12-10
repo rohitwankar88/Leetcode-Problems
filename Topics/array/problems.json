@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T18:32:58.315Z",
+  "updatedAt": "2026-12-10T18:33:22.099Z",
   "problems": [
     {
       "frontendId": "1",
@@ -312,6 +312,26 @@
           "path": "2183-count-array-pairs-divisible-by-k/2183-count-array-pairs-divisible-by-k.java",
           "sha": "f299024271969cf80b0bad69bd58e19d4ea314e3",
           "lastSyncedAt": "2026-12-10T18:30:18.027Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3065",
+      "title": "Minimum Operations to Exceed Threshold Value I",
+      "slug": "minimum-operations-to-exceed-threshold-value-i",
+      "problemName": "3065-minimum-operations-to-exceed-threshold-value-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i/",
+      "folderPath": "3065-minimum-operations-to-exceed-threshold-value-i/",
+      "readmePath": "3065-minimum-operations-to-exceed-threshold-value-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3065-minimum-operations-to-exceed-threshold-value-i.cpp",
+          "path": "3065-minimum-operations-to-exceed-threshold-value-i/3065-minimum-operations-to-exceed-threshold-value-i.cpp",
+          "sha": "c42e96065df8437844e11eb61e1a810acbb5628b",
+          "lastSyncedAt": "2026-12-10T18:33:22.099Z"
         }
       ]
     }
