@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-02T19:23:21.933Z",
+  "updatedAt": "2026-12-10T18:30:52.114Z",
   "problems": [
     {
       "frontendId": "233",
@@ -23,7 +23,7 @@
           "filename": "0233-number-of-digit-one.java",
           "path": "0233-number-of-digit-one/0233-number-of-digit-one.java",
           "sha": "ec38c8546075a579072a86455d547f9cd6d552ce",
-          "lastSyncedAt": "2026-12-02T19:23:21.933Z"
+          "lastSyncedAt": "2026-12-10T18:30:52.114Z"
         }
       ]
     }
