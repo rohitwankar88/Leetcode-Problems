@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T18:28:45.566Z",
+  "updatedAt": "2026-12-13T03:37:50.108Z",
   "problems": [
     {
       "frontendId": "1",
@@ -272,6 +272,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.java",
           "sha": "d075ca2d3485d1cb5b9f34adb1fd713a6b056b0a",
           "lastSyncedAt": "2026-12-10T18:46:24.316Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "442",
+      "title": "Find All Duplicates in an Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "problemName": "0442-find-all-duplicates-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+      "folderPath": "0442-find-all-duplicates-in-an-array/",
+      "readmePath": "0442-find-all-duplicates-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0442-find-all-duplicates-in-an-array.java",
+          "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java",
+          "sha": "54330b8e706df91a665a12d557eeee1c545484f0",
+          "lastSyncedAt": "2026-12-13T03:37:50.108Z"
         }
       ]
     },
