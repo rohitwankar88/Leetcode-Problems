@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T18:48:04.880Z",
+  "updatedAt": "2026-12-14T18:28:57.398Z",
   "problems": [
+    {
+      "frontendId": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "problemName": "0125-valid-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+      "folderPath": "0125-valid-palindrome/",
+      "readmePath": "0125-valid-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0125-valid-palindrome.java",
+          "path": "0125-valid-palindrome/0125-valid-palindrome.java",
+          "sha": "2e12aefe542b98862e13530bf6c4e539d4437a30",
+          "lastSyncedAt": "2026-12-14T18:28:57.398Z"
+        }
+      ]
+    },
     {
       "frontendId": "151",
       "title": "Reverse Words in a String",
