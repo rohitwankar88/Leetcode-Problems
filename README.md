@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 35 | 17 | 9 | 9 |
+| 37 | 18 | 10 | 9 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 2 |
 | 2026-12-13 | 3 |
 | 2026-12-14 | 1 |
-| 2026-12-15 | 2 |
+| 2026-12-15 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 23 | 66% |
-| Math | 11 | 31% |
-| Two Pointers | 11 | 31% |
-| Sorting | 8 | 23% |
-| Dynamic Programming | 7 | 20% |
-| Binary Search | 6 | 17% |
-| Hash Table | 6 | 17% |
-| String | 3 | 9% |
-| Bit Manipulation | 2 | 6% |
-| Counting | 2 | 6% |
+| Array | 24 | 65% |
+| Math | 11 | 30% |
+| Two Pointers | 11 | 30% |
+| Sorting | 8 | 22% |
+| Dynamic Programming | 7 | 19% |
+| Hash Table | 7 | 19% |
+| Binary Search | 6 | 16% |
+| String | 4 | 11% |
+| Bit Manipulation | 2 | 5% |
+| Counting | 2 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 23 |
+| [Array](Topics/array/) | 24 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Math](Topics/math/) | 11 |
@@ -70,8 +70,9 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
+| [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 3 |
+| [String](Topics/string/) | 4 |
 | [Two Pointers](Topics/two-pointers/) | 11 |
 <!---LeetHub Summary End-->
