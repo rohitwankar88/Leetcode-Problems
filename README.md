@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 18 | 10 | 9 |
+| 38 | 19 | 10 | 9 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 2 |
 | 2026-12-13 | 3 |
 | 2026-12-14 | 1 |
-| 2026-12-15 | 4 |
+| 2026-12-15 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 24 | 65% |
-| Math | 11 | 30% |
-| Two Pointers | 11 | 30% |
-| Sorting | 8 | 22% |
-| Dynamic Programming | 7 | 19% |
-| Hash Table | 7 | 19% |
+| Array | 25 | 66% |
+| Math | 11 | 29% |
+| Two Pointers | 11 | 29% |
+| Sorting | 8 | 21% |
+| Dynamic Programming | 7 | 18% |
+| Hash Table | 7 | 18% |
 | Binary Search | 6 | 16% |
 | String | 4 | 11% |
 | Bit Manipulation | 2 | 5% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 24 |
+| [Array](Topics/array/) | 25 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -67,6 +67,7 @@ Contains topicwise list of solved problems.
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
