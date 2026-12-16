@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T02:57:01.619Z",
+  "updatedAt": "2026-12-16T03:02:09.787Z",
   "problems": [
     {
       "frontendId": "1",
@@ -292,6 +292,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.java",
           "sha": "fe715bd605d9d0b44112b404ca55f0758d39b079",
           "lastSyncedAt": "2026-12-10T18:46:46.527Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "228",
+      "title": "Summary Ranges",
+      "slug": "summary-ranges",
+      "problemName": "0228-summary-ranges",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/summary-ranges/",
+      "folderPath": "0228-summary-ranges/",
+      "readmePath": "0228-summary-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0228-summary-ranges.java",
+          "path": "0228-summary-ranges/0228-summary-ranges.java",
+          "sha": "6ecc11ebb957a546faea8468df452c8cfd071154",
+          "lastSyncedAt": "2026-12-16T03:02:09.787Z"
         }
       ]
     },
