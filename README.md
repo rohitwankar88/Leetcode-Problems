@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 38 | 19 | 10 | 9 |
+| 39 | 19 | 11 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 20 |
+| 5 days | 5 days | 21 |
 
 | Date | Problems |
 | --- | ---: |
-| 2024-04-08 | 2 |
 | 2024-08-29 | 1 |
 | 2025-01-23 | 1 |
 | 2025-10-05 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-13 | 3 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 5 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 25 | 66% |
-| Math | 11 | 29% |
-| Two Pointers | 11 | 29% |
+| Array | 26 | 67% |
+| Math | 11 | 28% |
+| Two Pointers | 11 | 28% |
+| Hash Table | 8 | 21% |
 | Sorting | 8 | 21% |
 | Dynamic Programming | 7 | 18% |
-| Hash Table | 7 | 18% |
-| Binary Search | 6 | 16% |
-| String | 4 | 11% |
+| Binary Search | 6 | 15% |
+| String | 4 | 10% |
 | Bit Manipulation | 2 | 5% |
 | Counting | 2 | 5% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 25 |
+| [Array](Topics/array/) | 26 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -60,14 +60,14 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Hash Table](Topics/hash-table/) | 7 |
+| [Hash Table](Topics/hash-table/) | 8 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Math](Topics/math/) | 11 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
