@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 42 | 21 | 12 | 9 |
+| 43 | 22 | 12 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 22 |
+| 2 days | 5 days | 23 |
 
 | Date | Problems |
 | --- | ---: |
-| 2025-01-23 | 1 |
 | 2025-10-05 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-02 | 6 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 5 |
 | 2026-12-16 | 2 |
 | 2026-12-19 | 2 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 69% |
+| Array | 29 | 67% |
 | Math | 11 | 26% |
 | Two Pointers | 11 | 26% |
 | Hash Table | 9 | 21% |
 | Sorting | 8 | 19% |
-| Dynamic Programming | 7 | 17% |
+| Dynamic Programming | 7 | 16% |
 | Binary Search | 6 | 14% |
-| String | 4 | 10% |
+| String | 4 | 9% |
 | Monotonic Stack | 3 | 7% |
-| Stack | 3 | 7% |
+| Recursion | 3 | 7% |
 
 ## Topics
 
@@ -64,13 +64,14 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 9 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
+| [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 11 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 3 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Quicksort](Topics/quicksort/) | 2 |
-| [Recursion](Topics/recursion/) | 2 |
+| [Recursion](Topics/recursion/) | 3 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 8 |
