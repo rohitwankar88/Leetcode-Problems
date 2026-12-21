@@ -5,29 +5,45 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 2 | 1 | 1 | 0 |
+| 43 | 22 | 12 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 2 |
+| 2 days | 5 days | 23 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-18 | 1 |
-| 2026-12-21 | 1 |
+| 2025-10-05 | 1 |
+| 2026-11-30 | 1 |
+| 2026-12-02 | 6 |
+| 2026-12-03 | 1 |
+| 2026-12-07 | 2 |
+| 2026-12-09 | 2 |
+| 2026-12-10 | 1 |
+| 2026-12-12 | 2 |
+| 2026-12-13 | 3 |
+| 2026-12-14 | 1 |
+| 2026-12-15 | 5 |
+| 2026-12-16 | 2 |
+| 2026-12-19 | 2 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Bracket Sequences | 1 | 50% |
-| Linked List | 1 | 50% |
-| Math | 1 | 50% |
-| Recursion | 1 | 50% |
-| Stack | 1 | 50% |
-| String | 1 | 50% |
+| Array | 29 | 67% |
+| Math | 11 | 26% |
+| Two Pointers | 11 | 26% |
+| Hash Table | 9 | 21% |
+| Sorting | 8 | 19% |
+| Dynamic Programming | 7 | 16% |
+| Binary Search | 6 | 14% |
+| String | 4 | 9% |
+| Monotonic Stack | 3 | 7% |
+| Recursion | 3 | 7% |
 
 ## Topics
 
