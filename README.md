@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 43 | 22 | 12 | 9 |
+| 44 | 23 | 12 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 5 days | 23 |
+| 3 days | 5 days | 24 |
 
 | Date | Problems |
 | --- | ---: |
-| 2025-10-05 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-02 | 6 |
 | 2026-12-03 | 1 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 2 |
 | 2026-12-19 | 2 |
 | 2026-12-20 | 1 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 67% |
-| Math | 11 | 26% |
-| Two Pointers | 11 | 26% |
-| Hash Table | 9 | 21% |
-| Sorting | 8 | 19% |
+| Array | 29 | 66% |
+| Two Pointers | 12 | 27% |
+| Math | 11 | 25% |
+| Hash Table | 10 | 23% |
+| Sorting | 8 | 18% |
 | Dynamic Programming | 7 | 16% |
 | Binary Search | 6 | 14% |
 | String | 4 | 9% |
@@ -60,11 +60,12 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 7 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Hash Table](Topics/hash-table/) | 9 |
+| [Hash Table](Topics/hash-table/) | 10 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
-| [Linked List](Topics/linked-list/) | 2 |
+| [Linked List](Topics/linked-list/) | 3 |
 | [Math](Topics/math/) | 12 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 3 |
@@ -77,5 +78,5 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 5 |
-| [Two Pointers](Topics/two-pointers/) | 11 |
+| [Two Pointers](Topics/two-pointers/) | 12 |
 <!---LeetHub Summary End-->
