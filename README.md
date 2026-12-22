@@ -5,51 +5,39 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 44 | 23 | 12 | 9 |
+| 3 | 1 | 2 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 5 days | 24 |
+| 2 days | 2 days | 3 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-30 | 1 |
-| 2026-12-02 | 6 |
-| 2026-12-03 | 1 |
-| 2026-12-07 | 2 |
-| 2026-12-09 | 2 |
-| 2026-12-10 | 1 |
-| 2026-12-12 | 2 |
-| 2026-12-13 | 3 |
-| 2026-12-14 | 1 |
-| 2026-12-15 | 5 |
-| 2026-12-16 | 2 |
-| 2026-12-19 | 2 |
-| 2026-12-20 | 1 |
+| 2026-12-18 | 1 |
 | 2026-12-21 | 1 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 66% |
-| Two Pointers | 12 | 27% |
-| Math | 11 | 25% |
-| Hash Table | 10 | 23% |
-| Sorting | 8 | 18% |
-| Dynamic Programming | 7 | 16% |
-| Binary Search | 6 | 14% |
-| String | 4 | 9% |
-| Monotonic Stack | 3 | 7% |
-| Recursion | 3 | 7% |
+| String | 2 | 67% |
+| Array | 1 | 33% |
+| Bracket Sequences | 1 | 33% |
+| Hash Table | 1 | 33% |
+| Linked List | 1 | 33% |
+| Math | 1 | 33% |
+| Recursion | 1 | 33% |
+| Sorting | 1 | 33% |
+| Stack | 1 | 33% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 29 |
+| [Array](Topics/array/) | 30 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -62,7 +50,7 @@ Contains topicwise list of solved problems.
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Hash Table](Topics/hash-table/) | 10 |
+| [Hash Table](Topics/hash-table/) | 11 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
@@ -75,8 +63,8 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 4 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 8 |
+| [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 5 |
+| [String](Topics/string/) | 6 |
 | [Two Pointers](Topics/two-pointers/) | 12 |
 <!---LeetHub Summary End-->
