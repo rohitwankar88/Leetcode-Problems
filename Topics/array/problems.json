@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T16:35:33.208Z",
+  "updatedAt": "2026-12-22T07:21:57.843Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "563183313b199c2bdfc3f60f429a53c16724c25f",
           "lastSyncedAt": "2026-12-12T18:28:45.566Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "0049-group-anagrams/",
+      "readmePath": "0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0049-group-anagrams.java",
+          "path": "0049-group-anagrams/0049-group-anagrams.java",
+          "sha": "b5bad7dab7d13c9b45ee6c22c8ea6842626e8b0f",
+          "lastSyncedAt": "2026-12-22T07:21:57.843Z"
         }
       ]
     },
