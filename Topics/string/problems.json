@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-18T09:59:44.090Z",
+  "updatedAt": "2026-12-22T07:21:57.843Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "0020-valid-parentheses/0020-valid-parentheses.java",
           "sha": "2c0f436b304f356db6c9ae4584895229f9cc159d",
           "lastSyncedAt": "2026-12-18T09:59:44.090Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "0049-group-anagrams/",
+      "readmePath": "0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0049-group-anagrams.java",
+          "path": "0049-group-anagrams/0049-group-anagrams.java",
+          "sha": "b5bad7dab7d13c9b45ee6c22c8ea6842626e8b0f",
+          "lastSyncedAt": "2026-12-22T07:21:57.843Z"
         }
       ]
     },
