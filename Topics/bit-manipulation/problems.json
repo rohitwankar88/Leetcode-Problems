@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-10T18:49:12.487Z",
+  "updatedAt": "2026-12-24T16:28:27.497Z",
   "problems": [
     {
       "frontendId": "136",
@@ -44,6 +44,26 @@
           "path": "0268-missing-number/0268-missing-number.cpp",
           "sha": "7bbc3a4c5eabe549ed7a5826f810c0976b50f926",
           "lastSyncedAt": "2026-12-10T18:48:17.467Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "0287-find-the-duplicate-number/",
+      "readmePath": "0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0287-find-the-duplicate-number.java",
+          "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
+          "sha": "652990d118758164e44a94e15b10d784823107bc",
+          "lastSyncedAt": "2026-12-24T16:28:27.497Z"
         }
       ]
     }
