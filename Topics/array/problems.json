@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T10:49:00.937Z",
+  "updatedAt": "2026-12-24T16:28:27.497Z",
   "problems": [
     {
       "frontendId": "1",
@@ -392,6 +392,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.java",
           "sha": "d075ca2d3485d1cb5b9f34adb1fd713a6b056b0a",
           "lastSyncedAt": "2026-12-10T18:46:24.316Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "0287-find-the-duplicate-number/",
+      "readmePath": "0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0287-find-the-duplicate-number.java",
+          "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
+          "sha": "652990d118758164e44a94e15b10d784823107bc",
+          "lastSyncedAt": "2026-12-24T16:28:27.497Z"
         }
       ]
     },
