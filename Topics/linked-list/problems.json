@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-25T17:33:11.772Z",
+  "updatedAt": "2026-12-25T17:33:27.516Z",
   "problems": [
     {
       "frontendId": "2",
@@ -23,7 +23,7 @@
           "filename": "0002-add-two-numbers.java",
           "path": "0002-add-two-numbers/0002-add-two-numbers.java",
           "sha": "44849eacdcb9fd674e1e07821c6b67ed82484fdb",
-          "lastSyncedAt": "2026-12-21T05:08:58.440Z"
+          "lastSyncedAt": "2026-12-25T17:33:27.516Z"
         }
       ]
     },
