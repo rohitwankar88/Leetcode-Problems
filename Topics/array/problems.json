@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T17:32:12.888Z",
+  "updatedAt": "2026-12-25T17:32:29.705Z",
   "problems": [
     {
       "frontendId": "1",
@@ -431,7 +431,7 @@
           "filename": "0287-find-the-duplicate-number.java",
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
           "sha": "652990d118758164e44a94e15b10d784823107bc",
-          "lastSyncedAt": "2026-12-24T17:28:13.836Z"
+          "lastSyncedAt": "2026-12-25T17:32:29.705Z"
         }
       ]
     },
