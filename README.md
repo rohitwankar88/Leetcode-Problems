@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 47 | 23 | 13 | 11 |
+| 48 | 24 | 13 | 11 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 5 days | 27 |
+| 1 days | 5 days | 28 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-07 | 2 |
 | 2026-12-09 | 2 |
 | 2026-12-10 | 1 |
 | 2026-12-12 | 2 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 68% |
-| Two Pointers | 13 | 28% |
+| Array | 33 | 69% |
+| Two Pointers | 14 | 29% |
 | Hash Table | 11 | 23% |
 | Math | 11 | 23% |
 | Binary Search | 8 | 17% |
 | Sorting | 8 | 17% |
 | Dynamic Programming | 7 | 15% |
-| String | 4 | 9% |
+| String | 4 | 8% |
 | Bit Manipulation | 3 | 6% |
 | Divide and Conquer | 3 | 6% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 33 |
+| [Array](Topics/array/) | 34 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -79,5 +79,5 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 6 |
-| [Two Pointers](Topics/two-pointers/) | 13 |
+| [Two Pointers](Topics/two-pointers/) | 14 |
 <!---LeetHub Summary End-->
